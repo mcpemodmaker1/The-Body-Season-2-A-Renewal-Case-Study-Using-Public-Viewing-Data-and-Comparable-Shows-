@@ -48,4 +48,5 @@ Main risks: views fell 40% in week 3, and I have no cost or completion data.
 - TMDB data: https://github.com/mcpemodmaker1/The-Body-Season-2-A-Renewal-Case-Study-Using-Public-Viewing-Data-and-Comparable-Shows-/blob/main/launches_with_tmdb.csv
 
   This product uses the TMDB API but is not endorsed or certified by TMDB
-  AI assistance was used to narrow down dataset and code for specific relevant data. 
+  
+  AI assistance was used in this project to narrow down dataset and code for specific relevant data. 
