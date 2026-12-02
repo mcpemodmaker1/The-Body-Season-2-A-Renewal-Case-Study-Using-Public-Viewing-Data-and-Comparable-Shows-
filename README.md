@@ -41,9 +41,11 @@ Main risks: views fell 40% in week 3, and I have no cost or completion data.
 - This shows association, not why Netflix makes its decisions.
 
 ## Files
-- `[notebook name].ipynb`: full analysis
-- `comparables.csv`: the 88 comparable shows
-- `launches_with_tmdb.csv`:
+- full analysis: https://github.com/mcpemodmaker1/The-Body-Season-2-A-Renewal-Case-Study-Using-Public-Viewing-Data-and-Comparable-Shows-/blob/main/netflix_renewal_analysis.ipynb
+  
+- the 88 comparable shows: https://github.com/mcpemodmaker1/The-Body-Season-2-A-Renewal-Case-Study-Using-Public-Viewing-Data-and-Comparable-Shows-/blob/main/comparables.csv
+
+- TMDB data: https://github.com/mcpemodmaker1/The-Body-Season-2-A-Renewal-Case-Study-Using-Public-Viewing-Data-and-Comparable-Shows-/blob/main/launches_with_tmdb.csv
 
   This product uses the TMDB API but is not endorsed or certified by TMDB
   AI assistance was used to narrow down dataset and code for specific relevant data. 
