@@ -41,13 +41,17 @@ Main risks: views fell 40% in week 3, and I have no cost or completion data.
 - This shows association, not why Netflix makes its decisions.
 
 ## Data
-- Netflix data: https://assets.ctfassets.net/4cd45et68cgf/2PoZlfdc46dH2gQvI8eUzI/9db5840720c47acfcf7b89ffe2402860/What_We_Watched_A_Netflix_Engagement_Report_2024Jan-Jun.xlsx
+Netflix data: 
+-
+https://assets.ctfassets.net/4cd45et68cgf/2PoZlfdc46dH2gQvI8eUzI/9db5840720c47acfcf7b89ffe2402860/What_We_Watched_A_Netflix_Engagement_Report_2024Jan-Jun.xlsx
 - https://assets.ctfassets.net/4cd45et68cgf/6XSmoEjBjVMPRtYybT9d1E/8c0b0b2645b8712d5597b0bdbe0d64e2/What_We_Watched_A_Netflix_Engagement_Report_2024Jul-Dec.xlsx
 - https://assets.ctfassets.net/4cd45et68cgf/mplcXj5ulHDfbCPCr0f0I/5dbb6ec09f03df89706476e380e9b8bd/What_We_Watched_A_Netflix_Engagement_Report_2025Jan-Jun.xlsx
 - https://assets.ctfassets.net/4cd45et68cgf/2vdDPGLKA0XX2cjF2APJFn/7f1c367b39ed73a6a588751d3c5d0252/What_We_Watched_A_Netflix_Engagement_Report_2025Jul-Dec__6_.xlsx
 - https://assets.ctfassets.net/4cd45et68cgf/40WGcHJa9vRua31kU6Gbz5/43b15c7fbd6924392fc80e885839e39f/Netflix-s_What_We_Watched_Report_2026Jan-Jun__1_.xlsx
 
-- TMDB data: https://github.com/mcpemodmaker1/The-Body-Season-2-A-Renewal-Case-Study-Using-Public-Viewing-Data-and-Comparable-Shows-/blob/main/launches_with_tmdb.csv
+TMDB data: 
+-
+https://github.com/mcpemodmaker1/The-Body-Season-2-A-Renewal-Case-Study-Using-Public-Viewing-Data-and-Comparable-Shows-/blob/main/launches_with_tmdb.csv
 
 ## Files
 - full analysis: https://github.com/mcpemodmaker1/The-Body-Season-2-A-Renewal-Case-Study-Using-Public-Viewing-Data-and-Comparable-Shows-/blob/main/netflix_renewal_analysis.ipynb
